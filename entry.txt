@@ -1,0 +1,1 @@
+JavaScript: the only language where adding two numbers can give you a string, and the community calls that a feature.
