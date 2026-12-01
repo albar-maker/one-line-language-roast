@@ -23,7 +23,7 @@ def load_entry():
     try:
         with open(entry_path(), "r", encoding="utf-8") as handle:
             text = handle.read().strip()
-    except OSError:
+    except (OSError, UnicodeDecodeError):
         text = ""
     return text or ENTRY
 
